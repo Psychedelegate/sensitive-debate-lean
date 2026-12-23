@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan
+        run: |
+          curl -sSf https://elan.lean-lang.org/install.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch Mathlib cache
+        run: lake exe cache get
+
+      - name: Build
+        run: lake build
+
+      - name: Check axioms
+        run: |
+          lake env lean AxiomCheck.lean | tee axiom-check.log
+          python3 - <<'PY'
+          import re, sys
+          text = open("axiom-check.log").read()
+          if "sorryAx" in text:
+              sys.exit("sorryAx found in axiom audit")
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          entries = re.findall(
+              r"'([^']+)' (depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",
+              text, re.S)
+          if not entries:
+              sys.exit("axiom audit produced no entries")
+          bad = []
+          for name, _, axioms in entries:
+              used = {a.strip() for a in axioms.split(",") if a.strip()}
+              if not used <= allowed:
+                  bad.append((name, sorted(used)))
+          if bad:
+              sys.exit(f"non-standard axioms: {bad}")
+          print(f"Axiom audit OK: {len(entries)} declarations, standard axioms only.")
+          PY
+
+      - name: Check for sorry
+        run: |
+          # The word "sorry" appears only inside backticked prose in module docstrings,
+          # so ignore backticked mentions and look for an actual sorry/admit tactic.
+          if grep -rnwE "sorry|admit" --include='*.lean' SensitiveDebate/ SensitiveDebate.lean | grep -v '`'; then
+            echo "sorry or admit found"; exit 1
+          fi
+          if grep -rnE "^[[:space:]]*(axiom|constant)[[:space:]]|native_decide" --include='*.lean' SensitiveDebate/ SensitiveDebate.lean; then
+            echo "custom axiom or native_decide found"; exit 1
+          fi
+          echo "No sorry, custom axioms, or native_decide."

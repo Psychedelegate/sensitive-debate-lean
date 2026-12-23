@@ -1,0 +1,154 @@
+'SensitiveDebate.FBSDebate.flipBlock_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.flipBlock_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.mem_sensitiveBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.nonempty_of_mem_sensitiveBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.sum_filter_mem_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_weak_duality_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.primal_zero_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.dual_ones_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_set_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_set_bddAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsDual_set_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsDual_set_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.primal_le_fbsPrimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsDual_le_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_le_fbsDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_eq_zero_of_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.one_le_fbsPrimal_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_sampling_dist_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_optimal_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_strong_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.sampling_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.bobDist_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.bobDist_sum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.bobDist_sum_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.bobDist_hits_sensitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.lossProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.lossProb_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_maj3_allTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.witness_soundness_depth2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.witness_completeness_depth2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_soundness_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.witness_soundness_mixed_depth2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_light_sensitive_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.VisibleTree.eval_eq_collapsedFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_light_block_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_tree_composition_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.DetChecker.card_queriedSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.DetChecker.run_eq_of_agree_on_queried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.acceptProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.acceptProb_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.queryProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.sum_leafQuery_queryProb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.abs_acceptProb_sub_le_sum_queryProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.collapsed_function_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_query_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.maj3VisibleTree2_leafQuery_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.maj3VisibleTree2_leafQuery_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.maj3VisibleTree2_localFBS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.witness_fbs_composition_maj3_depth2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.witness_lower_bound_maj3_depth2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.DetInteractiveChecker.compile_run' does not depend on any axioms
+'SensitiveDebate.FBSDebate.RandInteractiveChecker.compile_acceptProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_interactive_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.fbs_debate_interactive_query_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.witness_interactive_lower_bound_maj3_depth2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbs_weak_duality_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedPrimal_zero_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_set_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_set_bddAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsDual_set_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsDual_set_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedPrimal_le_weightedFbsPrimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsDual_le_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_le_weightedFbsDual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_eq_zero_of_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_ge_min_of_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_pos_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_const_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_weighted_sampling_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_optimal_weighted_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbs_strong_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_weighted_light_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedBobDist_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.weightedBobDist_hits_sensitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.adaptiveLossProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_soundness_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.NonUniformTree.leafQuery_node_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.NonUniformTree.eval_eq_collapsedFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.NonUniformTree.one_le_treeSensitivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.NonUniformTree.numLeaves_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.HeteroDecompTree.toVisible_eval' depends on axioms: [Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.VisibleTree.toNonUniform_eval' depends on axioms: [propext, Quot.sound]
+'SensitiveDebate.FBSDebate.treeSensitivity_le_pow_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.exists_light_block_nonUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_tree_composition_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.sum_nonUniform_queryProb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.RandChecker.abs_acceptProb_sub_le_nonUniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_interactive_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.nonUniform_fbs_interactive_query_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SensitiveDebate.FBSDebate.weightedFbsPrimal_and2_allTrue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.fbsPrimal_id1_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.asymTree_numLeaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.asymTree_leafQuery_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.asymTree_allSensitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.asymTree_sensitivity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.asymTree_strict_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SensitiveDebate.FBSDebate.witness_asymTree_interactive_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
